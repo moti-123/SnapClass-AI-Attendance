@@ -35,7 +35,7 @@ def footer_dashboard():
             font-size: 14px;
         ">
             <span>
-                Developed by <strong>Moti Ram</strong>
+                Developed by <strong>Moti Ram | Bhavish | Muzamil</strong>
                 &nbsp;|&nbsp; SnapClass AI Attendance
             </span>
         </div>
