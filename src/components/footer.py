@@ -15,7 +15,7 @@ def footer_home():
             font-size: 14px;
         ">
             <span>
-                Developed by <strong>Team</strong>
+                Developed by <strong>Moti Ram</strong>
                 &nbsp;|&nbsp; SnapClass AI Attendance
             </span>
         </div>
@@ -35,7 +35,7 @@ def footer_dashboard():
             font-size: 14px;
         ">
             <span>
-                Developed by <strong>Moti Ram | Bhavish | Muzamil</strong>
+                Developed by <strong>Moti Ram</strong>
                 &nbsp;|&nbsp; SnapClass AI Attendance
             </span>
         </div>
